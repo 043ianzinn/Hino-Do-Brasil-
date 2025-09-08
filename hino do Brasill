@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hino Nacional Brasileiro</title>
+</head>
+<body>
+
+    <h1> <center> Hino Nacional </center> </h1>
+    <hr>
+
+    <div class="verso">
+        Ouviram do Ipiranga às margens plácidas<br>
+        <br>
+        E o sol da Liberdade, em raios fúlgidos,<br>
+        <br>
+        Brilhou no céu da pátria nesse instante.<br>
+        <br>
+        E o grito do Ipiranga foi um brado retumbante,<br>
+        <br>
+        Que ressoou na América Latina.<br>
+    </div>
+
+    <div class="verso">
+        Se o penhor dessa igualdade<br>
+        <br>
+        Conseguimos conquistar com braço forte,<br>
+        <br>
+        Em teu seio, ó Liberdade,<br>
+        <br>
+        Desafia o nosso peito a própria morte!
+    </div>
+
+    <hr>
+
+</body>
+</html>
